@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaSoft Studio | Next-Gen Digital Products & AI Solutions</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description"
+        content="NovaSoft Studio designs and builds premium, high-performance web applications and AI-integrated digital products with cutting-edge design and fluid interactions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Modern Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-wind"></i></span>
+                <span class="logo-text">Nova<span>Soft</span></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active-link" id="link-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#services" class="nav-link" id="link-services">Services</a></li>
+                    <li><a href="#features" class="nav-link" id="link-features">Features</a></li>
+                    <li><a href="#contact" class="nav-link nav-btn" id="link-contact">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Toggle Button -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <!-- Animated Background Spheres -->
+            <div class="bg-glow bg-glow-1"></div>
+            <div class="bg-glow bg-glow-2"></div>
+            <div class="bg-glow bg-glow-3"></div>
+
+            <div class="hero-container container">
+                <div class="hero-content scroll-reveal reveal-fade-up">
+                    <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Pioneering the Digital
+                        Frontier</span>
+                    <h1 class="hero-title">Crafting Next-Gen <br><span class="text-gradient">Digital Experiences</span>
+                    </h1>
+                    <p class="hero-desc">
+                        We build immersive, high-performance web applications and AI-powered solutions designed to scale
+                        your business and captivate users worldwide.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary" id="hero-cta-primary">Launch Project <i
+                                class="fa-solid fa-arrow-right-long"></i></a>
+                        <a href="#about" class="btn btn-secondary" id="hero-cta-secondary">Explore Studio</a>
+                    </div>
+                </div>
+
+                <!-- Floating Decorative Widget/UI -->
+                <div class="hero-graphic scroll-reveal reveal-fade-left">
+                    <div class="glass-card hero-widget">
+                        <div class="widget-header">
+                            <div class="widget-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="widget-title"><i class="fa-solid fa-code"></i> app.js</span>
+                        </div>
+                        <div class="widget-body">
+                            <pre><code><span class="code-keyword">const</span> novaStudio = {
+  mission: <span class="code-string">"Empower Creators"</span>,
+  tech: [<span class="code-string">"React"</span>, <span class="code-string">"Node"</span>, <span class="code-string">"AI"</span>],
+  status: <span class="code-string">"Ready to Build"</span>
+};
+
+<span class="code-keyword">function</span> <span class="code-function">init</span>() {
+  console.log(<span class="code-string">"System operational..."</span>);
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section" id="about">
+            <div class="container">
+                <div class="section-header scroll-reveal reveal-fade-up">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Designers, Engineers, and Innovators</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-content-grid">
+                    <div class="about-graphic scroll-reveal reveal-fade-right">
+                        <div class="about-img-wrapper">
+                            <div class="glow-border"></div>
+                            <!-- Styled SVG representing an abstract dashboard or futuristic visualization -->
+                            <div class="abstract-svg-card">
+                                <svg viewBox="0 0 400 300" class="abstract-svg">
+                                    <!-- Background grid -->
+                                    <defs>
+                                        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.05)"
+                                                stroke-width="1" />
+                                        </pattern>
+                                        <linearGradient id="svg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#6366f1" />
+                                            <stop offset="100%" stop-color="#a855f7" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="100%" height="100%" fill="url(#grid)" />
+                                    <!-- Circles & Charts -->
+                                    <circle cx="200" cy="150" r="80" fill="none" stroke="url(#svg-grad)"
+                                        stroke-width="3" stroke-dasharray="10 5" />
+                                    <circle cx="200" cy="150" r="50" fill="none" stroke="#22d3ee" stroke-width="2" />
+                                    <path d="M120,200 L180,110 L240,160 L320,80" fill="none" stroke="url(#svg-grad)"
+                                        stroke-width="4" stroke-linecap="round" />
+                                    <circle cx="120" cy="200" r="6" fill="#f8fafc" />
+                                    <circle cx="180" cy="110" r="6" fill="#f8fafc" />
+                                    <circle cx="240" cy="160" r="6" fill="#f8fafc" />
+                                    <circle cx="320" cy="80" r="6" fill="#f8fafc" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text scroll-reveal reveal-fade-left">
+                        <p class="about-description">
+                            At NovaSoft Studio, we bridge the gap between creative visual designs and high-speed
+                            functional engineering. Founded in 2021, we have partnered with innovative startups and
+                            global companies to construct performant solutions driven by software and intelligence.
+                        </p>
+                        <p class="about-description">
+                            Whether you need a bespoke cloud-native ecosystem, an intelligent generative AI dashboard,
+                            or a highly optimized brand website, our team executes with laser focus and uncompromising
+                            quality.
+                        </p>
+
+                        <div class="about-metrics">
+                            <div class="metric-item">
+                                <span class="metric-num">99%</span>
+                                <span class="metric-lbl">Client Retention</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-num">48+</span>
+                                <span class="metric-lbl">Shipped Projects</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-num">12M+</span>
+                                <span class="metric-lbl">End-User Reach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section section" id="services">
+            <div class="container">
+                <div class="section-header scroll-reveal reveal-fade-up">
+                    <span class="section-subtitle">What We Do</span>
+                    <h2 class="section-title">Engineered to Excel</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card glass-card scroll-reveal reveal-fade-up" id="service-1">
+                        <div class="service-icon-box purple-glow">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3 class="service-card-title">Brand & UI/UX Design</h3>
+                        <p class="service-card-desc">
+                            We map user journeys, design sleek interface systems, and draft unique identities that
+                            resonate with your core audience.
+                        </p>
+                        <span class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card glass-card scroll-reveal reveal-fade-up" id="service-2"
+                        style="animation-delay: 0.1s;">
+                        <div class="service-icon-box blue-glow">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="service-card-title">Web Engineering</h3>
+                        <p class="service-card-desc">
+                            Building performant, accessible single page apps and custom backends using modernized server
+                            architectures and frameworks.
+                        </p>
+                        <span class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card glass-card scroll-reveal reveal-fade-up" id="service-3"
+                        style="animation-delay: 0.2s;">
+                        <div class="service-icon-box cyan-glow">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3 class="service-card-title">AI & Smart Integrations</h3>
+                        <p class="service-card-desc">
+                            Empower your applications with large language models, structured automation, predictive
+                            workflows, and semantic analysis.
+                        </p>
+                        <span class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section section" id="features">
+            <div class="container">
+                <div class="section-header scroll-reveal reveal-fade-up">
+                    <span class="section-subtitle">Why Choose Us</span>
+                    <h2 class="section-title">Designed for Modern Standards</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature Box 1 -->
+                    <div class="feature-box glass-card scroll-reveal reveal-fade-up" id="feature-1">
+                        <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h4 class="feature-title">Ultra-Fast Performance</h4>
+                        <p class="feature-desc">Optimized core web vitals and custom payloads mean your apps load in
+                            milliseconds.</p>
+                    </div>
+
+                    <!-- Feature Box 2 -->
+                    <div class="feature-box glass-card scroll-reveal reveal-fade-up" id="feature-2">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h4 class="feature-title">Enterprise Security</h4>
+                        <p class="feature-desc">Robust security audits, encryption protocols, and tokenized
+                            authorization schemas.</p>
+                    </div>
+
+                    <!-- Feature Box 3 -->
+                    <div class="feature-box glass-card scroll-reveal reveal-fade-up" id="feature-3">
+                        <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h4 class="feature-title">Fully Responsive Layouts</h4>
+                        <p class="feature-desc">Adapts fluidly across screen types, from ultrawide desktops to compact
+                            smartphones.</p>
+                    </div>
+
+                    <!-- Feature Box 4 -->
+                    <div class="feature-box glass-card scroll-reveal reveal-fade-up" id="feature-4">
+                        <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h4 class="feature-title">Built-in Analytics</h4>
+                        <p class="feature-desc">Integrated dashboard options that monitor page visits, user clicks, and
+                            retention rates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal reveal-fade-up">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Ready to Start Your Project?</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Column -->
+                    <div class="contact-info scroll-reveal reveal-fade-right">
+                        <h3 class="contact-subtitle">Connect With Us Directly</h3>
+                        <p class="contact-text">
+                            Have questions or ideas? Reach out to us through our direct channels or fill out the contact
+                            form. Our response team will get back to you within 24 hours.
+                        </p>
+
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <h5>Email Us</h5>
+                                    <p>hello@novasoft.studio</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <h5>Call Us</h5>
+                                    <p>+1 (555) 019-2834</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <h5>Headquarters</h5>
+                                    <p>100 Innovation Way, Suite 400, San Francisco, CA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Column -->
+                    <div class="contact-form-wrapper glass-card scroll-reveal reveal-fade-left">
+                        <form class="contact-form" id="contact-form" novalidate>
+                            <!-- Name Field -->
+                            <div class="form-group" id="group-name">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="form-name" name="name" class="form-input"
+                                        placeholder="John Doe">
+                                </div>
+                                <span class="error-msg" id="error-name"><i class="fa-solid fa-circle-exclamation"></i>
+                                    Please enter your name.</span>
+                            </div>
+
+                            <!-- Email Field -->
+                            <div class="form-group" id="group-email">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="form-email" name="email" class="form-input"
+                                        placeholder="john@example.com">
+                                </div>
+                                <span class="error-msg" id="error-email"><i class="fa-solid fa-circle-exclamation"></i>
+                                    Please enter a valid email address.</span>
+                            </div>
+
+                            <!-- Message Field -->
+                            <div class="form-group" id="group-message">
+                                <label for="form-message" class="form-label">Your Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-message input-icon textarea-icon"></i>
+                                    <textarea id="form-message" name="message" class="form-input form-textarea"
+                                        placeholder="Tell us about your project or inquiry..."></textarea>
+                                </div>
+                                <span class="error-msg" id="error-message"><i
+                                        class="fa-solid fa-circle-exclamation"></i> Please enter your message.</span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane submit-icon"></i>
+                            </button>
+
+                            <!-- Success/Failure Feedback Alert -->
+                            <div class="form-feedback" id="form-feedback">
+                                <i class="fa-solid fa-circle-check"></i> Message sent successfully! We'll reply soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wind"></i></span>
+                    <span class="logo-text">Nova<span>Soft</span></span>
+                </a>
+                <p class="footer-desc">
+                    Designing and crafting premium digital interfaces that drive engagement and maximize functional
+                    value.
+                </p>
+                <div class="social-icons">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="NovaSoft Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="NovaSoft GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="NovaSoft LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="NovaSoft Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Studio</a></li>
+                    <li><a href="#services">Services Offered</a></li>
+                    <li><a href="#features">Key Features</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Join our monthly newsletter for design tips, web tech insights, and software updates.</p>
+                <form class="newsletter-form" id="newsletter-form"
+                    onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Enter your email" required aria-label="Newsletter email input">
+                    <button type="submit" aria-label="Subscribe to newsletter"><i
+                            class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 NovaSoft Studio. All Rights Reserved. SkillCraft Technology Internship Web Task 1.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
